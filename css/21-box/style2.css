@@ -1,0 +1,51 @@
+*{
+  box-sizing: border-box;
+}
+/* 1. Svarbu nuimti numatytąsias naršyklės paraštes */
+body, html {
+  padding: 0;
+  height: 100%;
+}
+
+/* 2. Konteineris, kuris užpildo visą ekraną */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center; 
+  max-width: 1200px; 
+  min-width: 320px;  
+  min-height: 100vh;       /* 100% matomo ekrano aukščio */
+  background-color: #e0e7ff; /* Šviesiai melsvas fonas akims paganyti */
+  margin: 0 auto;
+  gap: 50px;
+}
+
+/* 3. Kortelės stilius */
+.card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  flex-basis:  300px;        /* Neleidžia kortelei per daug išsiplėsti */
+  text-align: center;      /* Centruoja tekstą kortelės viduje */
+  font-family: sans-serif;
+}
+
+.card h2 {
+  padding: 10px 20px;
+  border-radius: 4px;
+  margin-top: 0;
+  color: #1e293b;
+}
+
+.card p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.box-1 {
+  /* position: absolute; */
+  top: 100px;
+  left: 100px;
+  z-index: 1;
+}

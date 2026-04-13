@@ -1,0 +1,496 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#container {
+  font-family: Arial, sans-serif;
+  max-width: 1200px;
+  width: 95%;
+  margin: 0 auto;
+}
+/* ====================
+     Bendri nustatymai
+==================== */
+.section {
+  padding: 20px;
+}
+.section:nth-child(2),
+.section:nth-child(4) {
+  background: #f9f9f9;
+}
+.section:nth-child(3) {
+  background: #f0f2f5;
+}
+
+.section p, li {
+  color: #666;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #fff;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 24px;
+  color: #ff4500;
+}
+
+/* Navigacijos išlygiavimas */
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-family: sans-serif;
+  font-weight: 500;
+  display: block;
+  padding: 10px;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  color: #ff4500;
+}
+
+/* bacground image */
+.hero-image {
+  background-image: url("../images/Backimg.jpg");
+  background-position: right center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* 4. Lygiuojame į KAIRĘ (x ašis) */
+  align-items: flex-start;
+  padding-left: 10%;
+  color: white;
+}
+
+.hero-image h1 {
+  margin-left: 0;
+  max-width: 450px;
+  line-height: 1.2;
+  margin-bottom: 80px; /* Tarpas tarp teksto ir inputų */
+}
+
+/* Formos (input + button) stilius */
+.hero-image form {
+  display: flex;
+  /* background-color: white; Dažnai paieškos laukai turi baltą foną po apačia */
+  padding: 5px;
+  border-radius: 4px;
+  gap: 10px;
+}
+
+.hero-image input {
+  border-radius: 4px;
+  border: none;
+  padding: 5px;
+  min-width: 300px;
+  outline: none; /* Nuima mėlyną rėmelį paspaudus */
+}
+
+.hero-image button {
+  border-radius: 4px;
+  background-color: #ff4500;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.figure-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 0 auto;
+  position: relative;
+  top: -70px;
+}
+
+.figure-box {
+  width: 300px; /* Rėmelio plotis */
+  height: 100%; /* Kad rėmelis užpildytų tėvo aukštį */
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.3);
+  padding-bottom: 20px;
+}
+
+.figure-box img {
+  width: 100%; /* Nuotrauka užpildo visą .figure-box plotį */
+  height: 100%; /* Nuotrauka užpildo visą .figure-box aukštį */
+  object-fit: cover; /* Nukerpa kraštus, kad išlaikytų proporcijas neištampant */
+  display: block;
+}
+
+.figcaption {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.figcaption h3 {
+  margin-bottom: 20px;
+  color: #ff4500;
+}
+.figcaption p {
+  color: #666;
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.section-header h2 {
+  margin-bottom: 20px;
+}
+.section-header > p {
+  margin-bottom: 50px;
+}
+.flex-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  /* padding: 20px; */
+  gap: 10px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  padding: 0 20px 20px;
+  flex-basis: calc(33.33% - 20px);
+  /* max-width: 300px; */
+  background-color: #fff;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.3);
+  border: 3px solid #f0f0f0;
+  border-radius: 5px;
+
+}
+
+.card h3 {
+  margin-bottom: 30px;
+}
+
+.card p {
+  color: #666;
+  margin-top: 20px;
+}
+
+.material-symbols-outlined {
+  font-size: 50px;
+  padding: 20px 0;
+  color: #ff4500;
+}
+.why-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch; /* Kad nuotrauka ir tekstas būtų vienodo aukščio */
+  max-width: 900px;
+  margin: 0 auto;
+  gap: 30px; /* Padidinkite tarpą čia, užuot naudoję daug paddingų */
+  padding: 20px;
+}
+
+.why-us,
+.why-image {
+  flex: 1; /* Abu stulpeliai užims po lygiai vietos */
+}
+
+.why-us {
+  /* padding: 20px;  */
+}
+.span-color {
+  color: #ff4500;
+  font-weight: bold;
+}
+/* Pataisyta: dabar margin bus tik šios sekcijos viduje */
+.why-us h2,
+.why-us p {
+  margin-bottom: 20px;
+}
+.list {
+  list-style-type: none;
+  padding: 0;
+}
+.list li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Tarpas tarp ikonos ir teksto */
+  margin-bottom: 8px;
+}
+.list li::before {
+  font-family: "Material Symbols Outlined";
+  content: "check"; /* Google Icons naudoja žodžius kaip kodus */
+  color: #ff5733;
+  font-size: 20px;
+}
+.why-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.footer {
+  background-color: #333;
+  display: flex;
+  justify-content: center;
+  /* align-items čia nebereikės, nes paddingas pats sukurs centrą */
+  padding: 20px 0;
+  color: #fff;
+}
+
+@media (max-width: 992px) {
+  /* Kortelės: po 2 eilutėje */
+  .card {
+    flex-basis: calc(50% - 20px);
+  }
+
+  .flex-card {
+    max-width: 100%;
+  }
+
+  /* Hero skiltis: pradedame mažinti tarpus */
+  /* .hero {
+    max-width: 30vh;
+  }
+  .hero-image {
+    padding-left: 5%;
+  } */
+}
+
+@media (max-width: 768px) {
+  /* Header: logotipas viršuje, navigacija apačioje */
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .header ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Hero forma: input ir button vienas po kitu */
+  .hero-image {
+    /* Sumažiname aukštį nuo 80vh iki 50vh ar 60vh */
+    height: 80vh;
+
+    /* Arba galite naudoti konkretų pikselių kiekį, jei norite daugiau kontrolės */
+    /* height: 400px; */
+
+    padding-left: 0;
+    align-items: center;
+    text-align: center;
+
+    /* Pakeičiame fono poziciją, kad mobiliame telefone matytųsi svarbiausia dalis */
+    background-position: right center;
+  }
+
+  .hero-image h1 {
+    font-size: 1.8rem; /* Šiek tiek sumažiname tekstą */
+    margin-bottom: 50px; /* Sumažiname didelį tarpą iki formos */
+    padding: 0 20px; /* Kad tekstas neliestų ekrano kraštų */
+  }
+
+  .hero-image form {
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    /* Jei forma vis tiek ne centre, pridėk šitą: */
+    margin: 0 auto;
+  }
+
+  .hero-image input {
+    min-width: unset;
+    width: 100%;
+  }
+
+  /* Figure sekcija: nuotraukos virsta viena eile */
+  .figure-container {
+    display: flex; /* Įsitikiname, kad flex įjungtas */
+    flex-wrap: wrap; /* Leidžiame elementams kristi į žemesnę eilutę */
+    justify-content: center; /* Centruojame trečiąją nuotrauką apačioje */
+    gap: 15px; /* Tarpas tarp nuotraukų */
+    position: relative;
+    top: -90px;
+    z-index: 10;
+  }
+
+  .figure-box {
+    /* Skaičiuojame plotį: 50% minus pusė tarpo (gap), kad tilptų lygiai du */
+    flex: 1 1 calc(50% - 10px);
+    max-width: 350px; /* Neleidžiame per daug išsipūsti */
+    background-color: #fff; /* Jei figcaption turi foną */
+  }
+
+  /* Jei nori, kad trečias elementas (paskutinis) būtų per visą plotį: */
+  /* .figure-box:last-child {
+      flex: 1 1 100%;
+      max-width: 400px; 
+  } */
+
+  /* Why Us sekcija: tekstas virš nuotraukos */
+  .why-container {
+    flex-direction: column;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+  .list {
+    display: inline-flex; /* Naudojame inline-flex, kad konteineris būtų tik tokio pločio, kiek reikia */
+    flex-direction: column;
+    align-items: flex-start; /* Svarbu: tekstas prasideda lygiai (varnelė po varnele) */
+
+    margin: 0 auto; /* Centruoja patį sąrašą tėvo viduje */
+    padding: 0;
+    width: fit-content; /* Sąrašas užims tiek vietos, kiek ilgiausia eilutė */
+    max-width: 100%;
+  }
+
+  .list li {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    width: 100%; /* Užpildo .list plotį */
+    margin-bottom: 12px;
+    white-space: normal; /* Leidžia tekstui persikelti, jei jis labai ilgas */
+  }
+
+  .why-image {
+    order: -1; /* Nuotrauka iškyla virš teksto (nebūtina, bet dažnai gražiau) */
+  }
+  .footer {
+    padding: 20px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Visos kortelės po vieną */
+  .card {
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  .hero-image h1 {
+    font-size: 28px; /* Mažiname šriftą, kad tilptų ekrane */
+  }
+
+  .navbar ul {
+    gap: 10px;
+    font-size: 14px;
+  }
+  .footer {
+    padding: 20px;
+    text-align: center;
+  }
+}
+@media (max-width: 480px) {
+  /* 1. Kortelės - po vieną (tavo jau parašyta) */
+  .card {
+    flex-basis: 100%;
+  }
+
+  /* 2. Nuotraukos (figure-box) - privalai nustatyti 100%, 
+     nes ankstesniame lūžyje (768px) nustatėme 50% */
+  .figure-box {
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .figure-container {
+    top: -60px; /* Mažiname pakėlimą, kad neuždengtų Hero turinio */
+    gap: 20px;
+  }
+
+  /* 3. Hero sekcija */
+  .hero-image {
+    /* Sumažiname aukštį nuo 80vh iki 50vh ar 60vh */
+    height: 60vh;
+  }
+  .hero-image h1 {
+    font-size: 24px; /* Dar šiek tiek mažesnis šriftas telefonams */
+    margin-bottom: 30px;
+  }
+
+  .hero-image form {
+    width: 95%; /* Kad forma neliestų ekrano kraštų */
+  }
+
+  /* 4. Navigacija */
+  .navbar ul {
+    flex-direction: column; /* Jei nori, kad meniu punktai būtų vienas po kitu */
+    gap: 5px;
+    font-size: 16px;
+  }
+
+  /* 1. Svarbiausia dalis: užtikriname, kad tėvinis konteineris neblokuotų centravimo */
+  .why-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centruoja viską viduje horizontaliai */
+    width: 100%;
+    padding: 20px;
+    overflow: hidden; /* Neleidžia turiniui išlipti */
+  }
+
+  .why-us {
+    width: 100%;
+    text-align: center;
+    padding: 0;
+  }
+
+  /* 2. Sąrašo centravimas */
+  .list {
+    display: inline-flex; /* Naudojame inline-flex, kad konteineris būtų tik tokio pločio, kiek reikia */
+    flex-direction: column;
+    align-items: flex-start; /* Svarbu: tekstas prasideda lygiai (varnelė po varnele) */
+
+    margin: 0 auto; /* Centruoja patį sąrašą tėvo viduje */
+    padding: 0;
+    width: fit-content; /* Sąrašas užims tiek vietos, kiek ilgiausia eilutė */
+    max-width: 100%;
+  }
+
+  .list li {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    width: 100%; /* Užpildo .list plotį */
+    margin-bottom: 12px;
+    white-space: normal; /* Leidžia tekstui persikelti, jei jis labai ilgas */
+  }
+
+  /* 3. Pašaliname galimus trukdžius iš kitų elementų */
+  #container {
+    width: 100%; /* Mobiliajame geriau 100%, kad nebūtų nereikalingų tarpų */
+    overflow-x: hidden;
+  }
+
+  .hero-image form {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  .footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 14px;
+  }
+}

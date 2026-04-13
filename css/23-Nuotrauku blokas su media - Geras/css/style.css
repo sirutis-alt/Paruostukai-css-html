@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 16px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  background-color: #e0e0e0;
+}
+
+.container {
+  max-width: 80rem;
+  min-width: 32rem;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  box-shadow: 0.3rem 0.5rem 1rem rgba(0, 0, 0, 0.3);
+  margin: 5rem auto;
+
+  
+}
+.gallery-wrapper {
+  max-width: 80rem;
+  min-width: 32rem;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  /* Flexbox išdėstymas */
+  display: flex;
+  gap: 1.5rem; /* Tarpas tarp nuotraukų */
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  /* aspect-ratio: 1 / 1; <-- visi kvadratai */
+  height: 200px;
+  overflow: hidden; /* <-- kad img neišlįstų */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  transition: 0.3s;
+}
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7);
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* 1. DIDELI EKRANAI (iki 1200px) */
+/* @media (max-width: 1200px) {
+  .container {
+    max-width: 1200px;
+    width: 95%;
+  }
+} */
+
+/* 2. VIDUTINIAI EKRANAI / PLANŠETĖS (iki 992px) */
+/* Čia padarome, kad eilutėje būtų 2 nuotraukos (100% / 2 = 50%) */
+@media (max-width: 992px) {
+  .box {
+    flex: 1 1 calc(50% - 1.5rem); 
+  }
+}
+
+/* Planšetės ir maži ekranai */
+@media (max-width: 768px) {
+  .box {
+    flex: 1 1 calc(50% - 1.5rem); /* Dar rodom po dvi nuotraukas */
+  }
+}
+
+/* Telefonai (žemesnė pusė) */
+@media (max-width: 576px) {
+  .box {
+    flex: 1 1 100%; /* Čia jau tik po vieną nuotrauką eilutėje */
+    height: 180px;  /* Galime dar labiau sumažinti aukštį */
+  }
+  
+  .container {
+    padding: 1rem;
+    margin: 1rem auto;
+  }
+}
+
+/* Patys mažiausi telefonai (jei reikia specifinių pataisymų) */
+@media (max-width: 375px) {
+  html {
+    font-size: 50%; /* Dar labiau sumažiname bazines proporcijas */
+  }
+  .box {
+    flex: 1 1 100%; /* Čia jau tik po vieną nuotrauką eilutėje */
+    height: 180px;  /* Galime dar labiau sumažinti aukštį */
+  }
+  
+  .container {
+    padding: 1rem;
+    margin: 1rem auto;
+  }
+}

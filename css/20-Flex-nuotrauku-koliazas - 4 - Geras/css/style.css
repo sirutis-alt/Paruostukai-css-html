@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Užtikrina, kad padding/border neišpūstų elementų */
+}
+
+.container {
+  max-width: 800px; /* Padidinau, kad geriau matytųsi 3 stulpeliai */
+  margin: 40px auto;
+  padding: 10px;
+}
+
+.skirtukas {
+  height: 50px; /* Tarpas tarp dviejų skirtingų galerijų */
+}
+
+/* --- 1 DALIS: KOLIAŽAS --- */
+
+.koliazas {
+  display: flex;
+  gap: 15px;
+  height: 600px; /* Pagrindinis aukštis, kurį dalinasi vaikai */
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 5px;
+}
+
+.box4 {
+  flex: 0 0 40%; /* Bazė 40%, neleisti augti/susitraukti */
+}
+
+.desine-turinys {
+  flex: 1; /* Paima visą likusią vietą (60%) */
+  display: flex;
+  flex-direction: column; /* Krauna elementus į apačią */
+  gap: 15px;
+}
+
+.box5 {
+  flex: 1; /* Paima 50% dešinės pusės aukščio */
+}
+
+.apacia-dvi {
+  flex: 1; /* Paima likusius 50% aukščio */
+  display: flex;
+  gap: 15px;
+}
+
+.maza {
+  flex: 1; /* Dvi mažos nuotraukos dalinasi plotį po lygiai */
+}
+
+/* --- 2 DALIS: 6 KORTELĖS --- */
+
+.konteineris-6 {
+  display: flex;
+  flex-wrap: wrap; /* Leidžia elementams lūžti į naują eilutę */
+  gap: 20px;
+}
+
+/* trys i viena eile  */
+.box1 {
+  /* flex-basis: pradinis taškas 33.33%. 
+     Atimame 13.4px, kad tarpai (gap) neišstumtų trečio elemento iš eilutės. */
+  flex-grow: 0; 
+  flex-shrink: 1;
+  flex-basis: calc(33.33% - 13.4px); 
+  
+  height: 250px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+ /* dvi i viena eile  */
+.box2, .box3 {
+  flex-grow: 0; 
+  flex-shrink: 1;
+  flex-basis: calc(50% - 10px); 
+  height: 250px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.box4 {
+  flex: 0 0 40%; /* Bazė 40%, neleisti augti/susitraukti */
+}
+
+
+/* --- RESPONSIVE (Mobiliesiems) --- */
+
+@media (max-width: 768px) {
+  /* Koliažas tampa vienu stulpeliu */
+  .koliazas {
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .aukstas-kaire, .platus-virsus, .maza {
+    height: 300px; /* Fiksuotas aukštis telefonams */
+    flex: 0 0 100%; /* Užima visą plotį */
+  }
+
+  /* 6 kortelės tampa 2 stulpeliais (arba 1) */
+  .box1 {
+    flex-basis: calc(50% - 10px); /* Dvi kortelės eilutėje */
+  }
+}
+
+@media (max-width: 480px) {
+  .box1 {
+    flex-basis: 100%; /* Viena kortelė eilutėje */
+  }
+}

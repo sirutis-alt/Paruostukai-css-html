@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-size: 16px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  background-color: #e0e0e0;
+}
+
+.container {
+  max-width: 80rem;
+  min-width: 32rem;
+  padding: 2rem;
+  background-color: #f9f9f9;
+  box-shadow: 0.3rem 0.5rem 1rem rgba(0, 0, 0, 0.3);
+  margin: 5rem auto;
+}
+.gallery-wrapper {
+  background-color: #f9f9f9;
+  /* Flexbox išdėstymas */
+  display: flex;
+  gap: 1.5rem; /* Tarpas tarp nuotraukų */
+  flex-wrap: wrap;
+}
+
+.box {
+  flex: 1;
+  /* aspect-ratio: 1 / 1; <-- visi kvadratai */
+  height: 200px;
+  overflow: hidden; /* <-- kad img neišlįstų */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+  transition: 0.3s;
+}
+.box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7);
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.25);
+}
+
+.box1,
+.box4 {
+  flex: 1 1 33%;
+}
+
+.box2,
+.box3 {
+  flex: 1 1 65%;
+}
+/* --- RESPONSIVE STANDARTAI --- */
+
+/* 1. Nuo 993px iki 1200px */
+@media (max-width: 1200px) {
+  .container {
+    /* max-width: 95%; Leidžiam konteineriui šiek tiek susitraukti */
+    margin: 2rem auto;
+  }
+}
+
+/* 2. Nuo 769px iki 992px (Planšetės - po dvi nuotraukas) */
+@media (max-width: 992px) {
+  .box1,
+  .box2,
+  .box3,
+  .box4 {
+    flex: 1 1 calc(50% - 1.5rem); /* Tikslus 50% skaičiavimas atėmus tarpus */
+  }
+}
+
+/* 3. Iki 768px (Mobilieji - po vieną nuotrauką) */
+@media (max-width: 768px) {
+  .box1,
+  .box2,
+  .box3,
+  .box4 {
+    flex: 1 1 calc(50% - 1.5rem); /* Tikslus 50% skaičiavimas atėmus tarpus */
+  }
+
+  .box {
+    height: 200px; /* Mobiliame ekrane galime aukštį sumažinti */
+  }
+
+  .gallery-wrapper {
+    gap: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  .box1,
+  .box2,
+  .box3,
+  .box4 {
+    flex: 1 1 100%;
+  }
+}
