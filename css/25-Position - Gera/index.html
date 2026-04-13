@@ -1,26 +1,104 @@
 <!doctype html>
 <html lang="en">
-	<head>
-		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Document</title>
-    <link rel="stylesheet" href="./css/normalize.css">
-    <link rel="stylesheet" href="./css/style.css">
-	</head>
-	<body>
-		<div class="container">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="left">
+        <img src="./img/chiemseherin.jpg" alt="" />
+      </div>
 
-			<div class="left">
-				<img src="./img/chiemseherin.jpg" alt="">
-			</div>
+      <div class="right">
+        <div class="box">
+          <hr />
+          <h2>Lorem, ipsum.</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Non eos ex
+            rem, iusto delectus perferendis similique ullam vitae quos labore
+            voluptatum impedit totam. Quas, iste quo laboriosam nesciunt ut
+            distinctio!
+          </p>
+        </div>
+      </div>
+    </div>
 
-			<div class="right">
-				<div class="box">
-					<hr>
-					<h2>Lorem, ipsum.</h2>
-					<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Non eos ex rem, iusto delectus perferendis similique ullam vitae quos labore voluptatum impedit totam. Quas, iste quo laboriosam nesciunt ut distinctio!</p>
-				</div>
-			</div>
-		</div>
-	</body>
+    <pre class="code-output">
+.container {
+  display: flex;
+  gap: 20px;
+  /* align-items: stretch; Užtikrina, kad abu blokai būtų vienodo aukščio */
+  width: 100%;
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 20px;
+}
+
+.left,
+.right {
+  flex: 1;
+  min-height: 300px;
+}
+
+.left {
+  position: relative;
+  top: 20px;
+  left: 10%;
+  z-index: 2;
+}
+.right {
+  position: relative;
+  top: -50px;
+  right: 15%;
+  z-index: 1;
+}
+
+.left img {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover;
+  display: block;
+}
+
+.box {
+  width: 100%;
+  height: 100%;
+  background-color: #f0f2f5;
+  box-shadow: 3px 5px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  /* PAKEITIMAS ČIA: */
+  align-items: flex-start; /* Visus elementus (hr, h2, p) lygiuojame į kairę */
+  padding-left: 50%; /* Nustumiame visą turinį į dešinę pusę naudojant padding */
+  padding-right: 20px; /* Tarpas nuo dešinio krašto */
+}
+
+.box hr {
+  border: none;
+  height: 2px;
+  background-color: orange;
+  width: 50px; /* Linija bus trumpa */
+  margin: 20px 0 5px 0; /* Tik tarpas apačioje */
+}
+
+.box h2,
+.box p {
+  margin: 0;
+  max-width: 300px; /* Apribojame tekstą, kad jis nebūtų per platus */
+  text-align: left; /* Tekstas prasideda nuo kairės */
+  padding: 10px 0;
+}
+
+.box h2 {
+  margin-bottom: 10px; /* Tarpas tarp antraštės ir teksto */
+}
+</pre
+    >
+  </body>
 </html>
