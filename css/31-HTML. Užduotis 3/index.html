@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03-HTML. Užduotis 3</title>
+  <style>
+      table,
+      td,
+      th {
+        border: 2px solid #d1d1d1;
+        border-collapse: collapse;
+        padding-left: 10px;
+        
+      }
+    </style>
+</head>
+<body>
+ <table style="height: 150px; table-layout: fixed; width: 500px;">
+       <caption style="margin-bottom: 20px;"><b>Mokinių tvarkaraščio pavyzdys</b></caption>
+        <tr>
+          <th>Diena</th>
+          <th>Dalykas</th>
+          <th>Klasė</th>
+          <th>Pastaba</th>
+        </tr>
+        <tr>
+          <td rowspan="2" style="background-color: #add8e6; vertical-align: top; padding: 10px;">Pirmadienis</td>
+          <td style="background-color: #90ee90;">Matematika</td>
+          <td rowspan="2" style="background-color: #ffb6c1; vertical-align: top; padding: 10px;">5A</td>
+          <td style="background-color: #ffffe0;">Kontrolinis</td>
+        </tr>
+        <tr>
+          <!-- <td>Pirm</td> -->
+          <td style="background-color: #ffa500;">Lietuvių kalba</td>
+          <!-- <td>5</td> -->
+          <td style="background-color: #d3d3d3;">Namų darbai</td>
+        </tr>
+        <tr>
+          <td style="background-color: #f08080;">Antradienis</td>
+          <td colspan="2" style="background-color: #20b2aa;">Kūno kultūra (jungtinė pamoka)</td>
+          <!-- <td>Kuno kultura </td> -->
+          <td style="background-color: #ffb6c1;">Sporto salė</td>
+        </tr>
+      </table>
+</body>
+</html>

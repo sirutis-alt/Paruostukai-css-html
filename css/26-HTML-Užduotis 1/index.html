@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04-HTML-Užduotis 1</title>
+    <style>
+     
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        max-width: 1000px;
+        margin: 50px auto;
+      }
+      div,
+      h2 {
+        margin-bottom: 2px;
+        margin-left: 50px;
+      }
+      p {
+        margin-bottom: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Title</h2>
+    <form action="#">
+      <div>
+        <label><input type="radio" name="lytis" value="Mr" /> Mr</label>
+        <label><input type="radio" name="lytis" value="Mrs" /> Mrs</label>
+        <label><input type="radio" name="lytis" value="Miss" /> Miss</label>
+      </div>
+      <div>
+        <p>First name</p>
+        <label for="firstname"></label>
+
+        <input type="text" name="First name" id="firstname" />
+        <p>Last name</p>
+        <label for="lastname"></label>
+
+        <input type="text" name="" id="lastname" />
+
+        <p>Email</p>
+        <label for="email"></label>
+        <input type="email" name="" id="email" />
+
+        <p>Phone number</p>
+        <label for="phone number"></label>
+        <input type="number" name="" id="number" />
+
+        <p>Password</p>
+        <label for="pasword"></label>
+        <input type="password" name="" id="pasword" />
+
+        <p>Country</p>
+        <label for="country"></label>
+        <select id="country">
+          <option value="">---Choose here--</option>
+          <option value="China">China</option>
+          <option value="Europe">Europe</option>
+          <option value="Asia">Asia</option>
+          <option value="Africa">Africa</option>
+        </select>
+
+        <p>
+          <label for=""></label>
+          <input type="checkbox" name="" id="checkbox" />
+          I agree to the <a href="#">term and condions</a>
+        </p>
+
+        <input type="submit" value="Sign up" style="margin-top: 10px" />
+        <input type="reset" value="Reset form" style="margin-top: 10px" />
+      </div>
+    </form>
+  </body>
+</html>

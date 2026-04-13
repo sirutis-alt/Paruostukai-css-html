@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04-HTML-Užduotis 2</title>
+    <style>
+      body {
+        margin-left: 60px;
+        width: 800px;
+      }
+      
+      h3 {
+        margin-bottom: 15px;
+      }
+
+      input {
+        width: 130px;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h2>Užpildykite formą:</h2>
+      <p><b>Visi laukai privalomi.</b></p>
+      <form action="#">
+        <div>
+          <h3>Vardas (iš didžiosios raidės):</h3>
+          <label for="vardas"></label>
+          <input
+            type="text"
+            name=""
+            id="vardas"
+            placeholder="Vardas"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų telefono numeris:</h3>
+          <label for="+370-xxx-xxxxx"></label>
+          <input
+            type="number"
+            name=""
+            id="+370-xxx-xxxxx"
+            placeholder="+370-xxx-xxxxx"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>El.pašto adresas:</h3>
+          <label for="email"></label>
+          <input
+            type="email"
+            name=""
+            id="email"
+            placeholder="el.p.adresas"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų mėgstamiausios internetinės svetainės adresas:</h3>
+          <label for="url"></label>
+          <input
+            type="url"
+            name=""
+            id="url"
+            placeholder="url adresas"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų gimimo data:</h3>
+          <label for="gimimodata"></label>
+          <input
+            type="text"
+            name=""
+            id="gimimodata"
+            placeholder="yyyy-mm-dd"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų amžius (18-65):</h3>
+          <label for="amzius"></label>
+          <input
+            type="number"
+            id="amzius"
+            name=""
+            min="18"
+            max="65"
+            placeholder="nuo 18 iki 65 metų"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų pašto kodas:</h3>
+          <label for="indeksas"></label>
+          <input
+            type="text"
+            name=""
+            id="indeksas"
+            placeholder="XX-01234"
+            required
+          />
+        </div>
+
+        <div>
+          <h3>Jūsų mėgstamiausia spalva:</h3>
+          <label for="color"></label>
+          <input
+            type="color"
+            name=""
+            id=""
+            placeholder="#000000"
+            style="width: 70px"
+            required
+          />
+        </div>
+        <input type="submit" value="Pateikti" style="width: 70px" required />
+      </form>
+    </div>
+  </body>
+</html>
