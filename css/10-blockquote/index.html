@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blockquote Spargalkė</title>
+    <link rel="stylesheet" href="./blockquote.css" />
+  </head>
+  <body>
+    <div class="container-box">
+      <div class="box-title">Blockquote & Typography</div>
+      <hr />
+      <pre class="code-output">
+/* 1. Klasikinė citata */
+blockquote {
+    border-left: 5px solid #3498db;
+    padding: 10px 20px;
+    margin: 20px 0;
+    background-color: #f9f9f9;
+    font-style: italic;
+    color: #555;
+}
+
+/* 2. Citatos autorius */
+blockquote cite {
+    display: block;
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #888;
+    font-style: normal;
+    font-weight: bold;
+}
+
+/* 3. Kabučių pridėjimas per Pseudo-elementus */
+blockquote::before {
+    content: open-quote;
+    font-size: 2rem;
+    color: #ccc;
+    line-height: 0;
+    vertical-align: -0.4em;
+}</pre
+      >
+    </div>
+  </body>
+</html>

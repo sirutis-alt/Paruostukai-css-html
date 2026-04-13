@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button Spargalkė</title>
+    <link rel="stylesheet" href="./button.css" />
+  </head>
+  <body>
+    <div class="container-box">
+      <div class="box-title">Interactive Buttons & Effects</div>
+      <hr />
+      <pre class="code-output">
+/* 1. Pagrindinis mygtuko stilius */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease; /* Sklandus efektas */
+}
+
+/* 2. Spalvų variacijos */
+.btn-primary {
+    background-color: #3498db;
+    color: white;
+}
+
+.btn-outline {
+    background-color: transparent;
+    border: 2px solid #3498db;
+    color: #3498db;
+}
+
+/* 3. Hover efektai */
+.btn-primary:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px); /* Pakyla į viršų */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.btn-outline:hover {
+    background-color: #3498db;
+    color: white;
+}
+
+/* 4. Mygtuko išjungimas (Disabled) */
+.btn:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+    opacity: 0.7;
+}</pre
+      >
+    </div>
+  </body>
+</html>

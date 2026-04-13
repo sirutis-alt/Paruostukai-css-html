@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <title>Header Pavyzdys</title>
+    <link rel="stylesheet" href="header-1.css"> 
+    <style>
+        /* Papildomas stilius, kad kodo blokas gražiai atrodytų po pavyzdžiu */
+        .code-display {
+            background: #2d3436;
+            color: #fab1a0;
+            padding: 20px;
+           margin: 50px auto;
+            border-radius: 8px;
+            text-align: left;
+            max-width: 90%;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">LOGO</div>
+            <ul>
+                <li><a href="#">Pradžia</a></li>
+                <li><a href="#">Apie</a></li>
+            </ul>
+        </nav>
+        
+        <div class="content">
+            <h1>Gamta yra nuostabi</h1>
+            <p>Atraskite gražiausias vietas pasaulyje</p>
+        </div>
+
+        <a href="#" class="header-button">Sužinoti daugiau</a>
+    </header>
+
+    <center>
+        <pre class="code-display">
+/* TAVO CSS KODAS: */
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../img/nature.jpg");
+  background-position: center;
+  background-size: cover;
+  color: var(--text-white);
+  text-align: center;
+  height: 35rem;
+  padding: 2rem;
+  gap: 2rem;
+}
+
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-white);
+  font-weight: bold;
+}
+
+.header-button {
+  display: inline-block;
+  padding: 1.2rem 2.5rem;
+  background-color: var(--button-bg);
+  color: var(--text-white);
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+        </pre>
+    </center>
+
+</body>
+</html>

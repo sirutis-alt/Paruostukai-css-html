@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kortelės komponentas (Card)</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./navbar.css" />
+  </head>
+
+  <body>
+    <div class="container-box">
+      <div class="box-title">Kortelės komponentas (Card)</div>
+      <hr />
+      <pre class="code-output">
+//* 1. Kortelės komponentas (Card) */
+.card {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden; /* Svarbu: kad img kampai nepaslėptų radius */
+    max-width: 300px;
+}
+
+.card-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Užtikrina, kad foto neišsikraipytų */
+}
+
+.card-content {
+    padding: 15px;
+}
+
+/* 2. Ženklelis (Badge / Tag) */
+.badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-primary { background: #3498db; color: white; }
+.badge-success { background: #2ecc71; color: white; }
+
+/* 3. Sąrašo komponentas be taškų */
+.list-unstyled {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}</pre
+      >
+    </div>
+  </body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Spargalkė</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container-box">
+      <div class="box-title">Media Queries & Responsiveness</div>
+      <hr />
+      <pre class="code-output">
+/* 1. Pagrindinis principas: Flex-wrap */
+.parent {
+    display: flex;
+    flex-wrap: wrap; /* BŪTINA: leidžia nukristi į kitą eilę */
+    gap: 20px;
+}
+
+/* 2. Standartiniai Breakpoints (Lūžio taškai) */
+
+/* Planšetės (iki 1024px) */
+@media (max-width: 1024px) {
+    .column {
+        flex: 0 0 calc(50% - 20px); /* 2 stulpeliai per plotį */
+    }
+}
+
+/* Telefonai (iki 768px arba 600px) */
+@media (max-width: 768px) {
+    .column {
+        flex: 0 0 100%; /* 1 stulpelis per visą plotį */
+    }
+    
+    .hide-mobile {
+        display: none; /* Paslėpti elementus telefone */
+    }
+    
+    h1 {
+        font-size: 1.5rem; /* Mažesnis tekstas telefonams */
+    }
+}
+
+/* 3. Vaizdų pritaikymas */
+img {
+    max-width: 100%;
+    height: auto; /* Neleidžia nuotraukai "išlipti" iš rėmų */
+}</pre
+      >
+    </div>
+  </body>
+</html>

@@ -1,0 +1,80 @@
+.figure__image {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+.small,
+.large {
+  height: 30rem;
+  overflow: hidden;
+}
+
+.small img,
+.large img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.small {
+  flex: 1 1 30%;
+}
+.large {
+  flex: 1 1 60%;
+}
+/* 1. Pakoreguotas body, kad leistų slinkti, jei ekranas mažas */
+body {
+    margin: 0;
+    min-height: 100vh; /* Pakeista iš height į min-height */
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    background-color: #f0f2f5;
+    font-family: sans-serif;
+    overflow-y: auto; /* Leidžiame vertikalų scroll, jei reikia */
+    padding: 20px;    /* Pridedame tarpą nuo ekrano kraštų */
+}
+
+/* Pagrindinė dėžutė */
+.container-box {
+    width: 100%;          /* Leidžiame prisitaikyti */
+    max-width: 600px;     /* Padidiname maksimalų plotį nuo 400 iki 600 */
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4); 
+}
+
+.box-title {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+}
+
+hr {
+    width: 100%;
+    border: 0;
+    border-top: 1px solid #eee;
+    margin: 10px 0;
+}
+
+/* Kodo išvaizda dėžutės viduje */
+.code-output {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 14px;      /* Šiek tiek padidintas skaitomumas */
+    color: #444;
+    margin: 0;
+    width: 100%;
+    text-align: left;
+    overflow-x: auto;
+    line-height: 1.4;    /* Sumažiname tarpą tarp eilučių tik kodui */
+    box-sizing: border-box; /* Kad paddingas neišpūstų pločio */
+    font-family: 'Courier New', monospace; /* Programavimo šriftas */
+}

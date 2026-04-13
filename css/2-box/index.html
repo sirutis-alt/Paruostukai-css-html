@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Box</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./box.css" />
+  </head>
+
+  <body>
+    <div class="container-box">
+      <div class="box-title">Box</div>
+      <hr />
+      <pre class="code-output">
+/* CSS kodas: */
+
+/* 3. Centravimas (Flexbox) tėviniame elemente */
+.parent {
+    display: flex;
+    justify-content: center; /* Horizontas */
+    align-items: center;     /* Vertikalė */
+    min-height: 100vh;
+}
+
+/* 1. Pilna elementų kontrolė */
+.box {
+    width: 300px;
+    height: auto;
+    padding: 20px;       /* Vidinė erdvė */
+    margin: 10px auto;   /* Išorinis tarpas (auto centruoja) */
+    border: 2px solid #333;
+    border-radius: 8px;  /* Apvalinti kampai */
+    box-sizing: border-box; /* BŪTINA: padding nepadidina pločio */
+}
+
+/* 2. Box Shadow (šešėlis) */
+.shadow-box {
+    /* horizontal | vertical | blur | spread | color */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* 4. Background Image (Hero box) */
+.hero-box {
+    background-image: url('img.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}</pre
+      >
+    </div>
+  </body>
+</html>

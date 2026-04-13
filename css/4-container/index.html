@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>05-HTML. Užduotis 2</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link rel="stylesheet" href="./container.css" />
+  </head>
+
+  <body>
+    <div class="container-box">
+      <div class="box-title">Container</div>
+      <hr />
+      <pre class="code-output">
+/* CSS kodas: */
+/* 1. Klasikinis fiksuoto pločio konteineris */
+.container {
+    width: 100%;           /* Užima visą plotą mažuose ekranuose */
+    max-width: 1200px;     /* Neleidžia išsiplėsti per daug dideliuose */
+    margin: 0 auto;        /* CENTRAVIMAS: viršus/apačia 0, kairė/dešinė auto */
+    padding: 0 15px;       /* Apsauga, kad tekstas neliestų ekrano kraštų telefone */
+}
+
+/* 2. Full-width sekcija su vidiniu konteineriu */
+section {
+    width: 100%;
+    background-color: #f0f0f0;
+    padding: 50px 0;       /* Vertikalūs tarpai sekcijai */
+}
+
+/* 3. Container-fluid (jei reikia pilno pločio su tarpais) */
+.container-fluid {
+    width: 100%;
+    padding: 0 30px;
+}
+
+/* 4. Flex centravimas viduje (jei konteineryje tik vienas elementas) */
+.flex-center {
+    display: flex;
+    justify-content: center;
+}</pre
+      >
+    </div>
+  </body>
+</html>

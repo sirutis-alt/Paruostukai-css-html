@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Media Queries Standartai</title>
+    <link rel="stylesheet" href="./media.css" />
+  </head>
+  <body>
+    <div class="container-box">
+      <div class="box-title">Standard Breakpoints (Max-width)</div>
+      <hr />
+      <pre class="code-output">
+/* 1. DIDELI EKRANAI (Laptops/Desktops 1200px) */
+@media (max-width: 1200px) {
+    .container { max-width: 960px; }
+}
+
+/* 2. PLANŠETĖS (Tablets 992px) */
+@media (max-width: 992px) {
+    .container { max-width: 720px; }
+    .column { flex: 0 0 50%; } /* 2 stulpeliai vietoj 4 */
+}
+
+/* 3. MAŽOS PLANŠETĖS / DIDELI TEL. (768px) */
+@media (max-width: 768px) {
+    .container { max-width: 540px; }
+    .hide-on-mobile { display: none; } /* Slepiam elementus */
+    .menu { flex-direction: column; } /* Vertikalus meniu */
+}
+
+/* 4. TELEFONAI (576px) */
+@media (max-width: 576px) {
+    .container { width: 100%; padding: 0 15px; }
+    .column { flex: 0 0 100%; } /* 1 stulpelis per visą plotį */
+    h1 { font-size: 1.8rem; } /* Mažiname šriftą */
+}
+/* 1. Vidutinis telefonas (480px - 498px) */
+@media (max-width: 498px) {
+    .box {
+        padding: 10px; /* Mažiname tarpus, kad taupytume vietą */
+    }
+    .btn {
+        width: 100%; /* Mygtukai per visą plotį - lengviau paspausti */
+        display: block;
+    }
+}
+
+/* 2. Mažas telefonas ( 375px - iPhone SE/Mini) */
+@media (max-width: 375px) {
+    body {
+        padding: 10px; /* Dar labiau suspaudžiame rėmus */
+    }
+    h1 {
+        font-size: 1.4rem; /* Labai svarbu: kad ilgas tekstas netelptų */
+    }
+    .hide-on-tiny {
+        display: none; /* Paslepiame viską, kas nebūtina */
+    }
+    .card-title {
+        font-size: 1rem;
+    }
+  }
+</pre
+      >
+    </div>
+  </body>
+</html>

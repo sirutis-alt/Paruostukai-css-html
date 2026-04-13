@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table Spargalkė</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container-box">
+      <div class="box-title">HTML Table Styling</div>
+      <hr />
+      <pre class="code-output">
+/* 1. Pagrindinis lentelės stilius */
+table {
+    width: 100%;
+    /* Sujungia rėmelius į vieną liniją (BŪTINA) */
+    border-collapse: collapse; 
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: left;
+}
+
+/* 2. Galvutės (Header) stilius */
+thead tr {
+    background-color: #3498db;
+    color: white;
+    font-weight: bold;
+}
+
+/* 3. Laukelių (Cell) tarpai ir rėmeliai */
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+}
+
+/* 4. Zebra stilius (kas antra eilutė pilka) */
+tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+/* 5. Hover efektas užvedus ant eilutės */
+tbody tr:hover {
+    background-color: #f1f1f1;
+    cursor: default;
+}
+
+/* 6. Responsyvumas - leidžia skrolinti lentelę telefone */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+caption: Gali naudoti <caption>Lentelės pavadinimas</caption> <br>tiesiai po table žyma, kad pridėtum antraštę virš lentelės.
+
+colspan="2" sujungia du stulpelius į vieną (horizontali jungtis).
+
+rowspan="2" sujungia dvi eilutes į vieną (vertikali jungtis).
+
+Jei dėstytojas paprašys, kad lentelė „neišliptų“ iš ekrano <br> mažame telefone, visada apgaubk table į div su klase <br>
+ .table-wrapper ir tam div'ui <br>uždėk overflow-x: auto;. Tai leis braukti lentelę į šonus telefone, <br>bet nesugadins viso puslapio dizaino.
+</pre
+      >
+    </div>
+  </body>
+</html>

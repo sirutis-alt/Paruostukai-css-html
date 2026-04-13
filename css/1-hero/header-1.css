@@ -1,0 +1,127 @@
+:root {
+  /* Pagrindinės spalvos */
+  --primary-color: #ff4500; /* Oranžinė (ikonos, akcentai) */
+  --secondary-color: #007bff; /* Mėlyna (hover efektas) */
+  --bg-light: #f7f7f7; /* Šviesiai pilka sekcija */
+  --bg-dark: #d9d9d9; /* Tamsiau pilka sekcija */
+  --text-main: #333333; /* Pagrindinis tekstas */
+  --text-white: #ffffff; /* Balta tekstui */
+
+  /* Mygtuko spalvos */
+  --button-bg: #ffff00; /* Geltona */
+  --button-text: #333333; /* Tamsus tekstas ant geltono */
+  --button-hover: #e6e600; /* Tamsesnė geltona užvedus */
+
+  /* Pagalbinės */
+  --border-color: #cccccc;
+  --footer-bg: #222222;
+  --hr-color: orange;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+body {
+  font-size: 16px;
+}
+
+#container {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 1200px; /* Neleidžia išsiplėsti per daug plačiai */
+  width: 100%; /* Mažuose ekranuose užima 90% pločio */
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../img/nature.jpg");
+  background-position: center;
+  background-size: cover;
+  color: var(--text-white);
+  text-align: center;
+  height: 35rem;
+  padding: 4rem;
+}
+.navbar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-white);
+  font-weight: bold;
+}
+
+.header-button {
+  display: inline-block;
+  padding: 1.2rem 2.5rem;
+  background-color: var(--button-bg);
+  color: var(--text-white);
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.header-button:hover {
+  background-color: var(--button-hover);
+}
+
+@media (max-width: 767px) {
+  .header {
+    height: auto; /* Leidžia headeriui išsitempti pagal turinį */
+    padding: 3rem 2rem 6rem 2rem; /* Daugiau vietos viršuje ir apačioje */
+    
+    /* Ši eilutė sukuria vienodus tarpus tarp .navbar, h1, p ir mygtuko */
+    gap: 3rem; 
+  }
+
+  .navbar {
+    flex-direction: column;
+    gap: 2rem; /* Tarpas tarp Logo ir UL sąrašo */
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 1.5rem; /* Tarpas tarp pačių meniu punktų (Home, Products...) */
+  }
+
+  /* Jei nori, kad tekstas nebūtų sulipęs */
+  .header h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+  }
+
+  .header p {
+    font-size: 1.8rem;
+    margin: 0; /* Nuimam default marginus, nes naudojam gap ant tėvo */
+  }
+
+  .header-button {
+    margin: 0; /* Leidžiam 'gap' kontroliuoti atstumą */
+    width: 50%; /* Mobiliame telefone patogiau spausti platesnį mygtuką */
+  }
+}

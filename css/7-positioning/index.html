@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Positioning Spargalkė</title>
+    <link rel="stylesheet" href="./positioning.css">
+</head>
+<body>
+    <div class="container-box">
+        <div class="box-title">CSS Positioning Guide</div>
+        <hr>
+        <pre class="code-output">
+/* 1. Relative (Tėvinis elementas) */
+.parent {
+    position: relative; /* BŪTINA, kad vaikai su 'absolute' neišlakstytų */
+    width: 300px;
+    height: 200px;
+}
+
+/* 2. Absolute (Vaikas viduje) */
+.child-absolute {
+    position: absolute;
+    top: 10px;      /* Atstumas nuo viršaus */
+    right: 10px;    /* Atstumas nuo dešinės */
+    background: red;
+}
+
+/* 3. Centravimas su Absolute (klasikinis triukas) */
+.centered-abs {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Idealiai centruoja per vidurį */
+}
+
+/* 4. Fixed (Priklijuotas prie ekrano) */
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000; /* Kad būtų visada viršuje kitų elementų */
+}
+
+/* 5. Sticky (Priklimpa pasiekus kraštą) */
+.sidebar {
+    position: sticky;
+    top: 20px;
+}</pre>
+    </div>
+</body>
+</html>

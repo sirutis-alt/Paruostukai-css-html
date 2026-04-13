@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>hr Spargalkė</title>
+    <link rel="stylesheet" href="./hr.css">
+</head>
+<body>
+    <div class="container-box">
+        <div class="box-title">Horizontal Rule Styling</div>
+        <hr>
+        <pre class="code-output">
+/* 1. Klasikinis - spalva ir storis */
+hr.simple {
+    border: 0;
+    border-top: 2px solid #3498db;
+    margin: 20px 0;
+}
+
+/* 2. Trumpas ir centruotas (dažnai po antraštėmis) */
+hr.short {
+    border: 0;
+    border-top: 3px solid #e74c3c;
+    width: 50px;
+    margin: 10px auto;
+}
+
+/* 3. Gradientinis (išblunkantis) */
+hr.gradient {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, transparent, #ccc, transparent);
+}
+
+/* 4. Su tekstu arba ikona viduryje */
+.hr-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #888;
+}
+.hr-text::before, .hr-text::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+.hr-text:not(:empty)::before { margin-right: .25em; }
+.hr-text:not(:empty)::after { margin-left: .25em; }</pre>
+    </div>
+</body>
+</html>
